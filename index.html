@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal website of Kittiphum Saiphoklang — background, skills, selected work, and contact."
+  />
+  <meta property="og:title" content="Kittiphum Saiphoklang" />
+  <meta
+    property="og:description"
+    content="Personal website of Kittiphum Saiphoklang — background, skills, selected work, and contact."
+  />
+  <meta property="og:type" content="website" />
+  <title>Kittiphum Saiphoklang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Kittiphum Saiphoklang home">
+        <span class="brand-mark" aria-hidden="true">KS</span>
+        <span class="brand-name">Kittiphum Saiphoklang</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">Personal Portfolio</p>
+        <h1 class="hero-title reveal" id="hero-title">
+          Kittiphum Saiphoklang
+        </h1>
+        <p class="hero-subtitle reveal">
+          Building thoughtful digital work with clarity, precision, and care.
+          Welcome to my corner of the web — a home for my background, skills,
+          selected projects, and ways to connect.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#projects">Explore Projects</a>
+          <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+        </div>
+        <dl class="hero-meta reveal" aria-label="Quick highlights">
+          <div class="meta-item">
+            <dt>Focus</dt>
+            <dd>Product, Engineering &amp; Problem Solving</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Status</dt>
+            <dd><span class="status-dot" aria-hidden="true"></span>Open to meaningful conversations</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container section-grid">
+        <div class="section-heading reveal">
+          <p class="section-index">01</p>
+          <h2 id="about-title">About</h2>
+        </div>
+        <div class="section-body reveal">
+          <p class="lead">
+            Hello, I'm <strong>Kittiphum Saiphoklang</strong>. I enjoy turning
+            complex ideas into clean, reliable solutions that feel effortless to
+            use.
+          </p>
+          <p>
+            This site brings together what I'm working on, the tools and
+            disciplines I rely on most, and the easiest ways to reach me. Replace
+            this paragraph in <code>index.html</code> with your own story,
+            background, or current role whenever you're ready.
+          </p>
+          <div class="principles-grid">
+            <article class="principle-card">
+              <h3>Clarity First</h3>
+              <p>Simple structure, readable work, and decisions grounded in real outcomes.</p>
+            </article>
+            <article class="principle-card">
+              <h3>Craft &amp; Reliability</h3>
+              <p>Attention to detail across architecture, interface design, and execution.</p>
+            </article>
+            <article class="principle-card">
+              <h3>Continuous Learning</h3>
+              <p>Staying curious, exploring new tools, and sharpening fundamentals every day.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container section-grid">
+        <div class="section-heading reveal">
+          <p class="section-index">02</p>
+          <h2 id="skills-title">Skills &amp; Toolkit</h2>
+          <p class="section-note">Customizable core areas and tools.</p>
+        </div>
+        <div class="section-body">
+          <div class="skills-grid">
+            <article class="card reveal">
+              <div class="card-header">
+                <span class="card-tag">Core</span>
+                <h3>Web &amp; Frontend</h3>
+              </div>
+              <p class="card-text">
+                Responsive layouts, accessible semantic markup, modern CSS, and
+                clean client-side interactions.
+              </p>
+              <ul class="pill-list" aria-label="Web and Frontend skills">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Responsive Design</li>
+              </ul>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-header">
+                <span class="card-tag">Systems</span>
+                <h3>Software &amp; Workflow</h3>
+              </div>
+              <p class="card-text">
+                Structured problem solving, version control, automation, and
+                maintainable codebases.
+              </p>
+              <ul class="pill-list" aria-label="Software and Workflow skills">
+                <li>Git &amp; GitHub</li>
+                <li>APIs</li>
+                <li>Automation</li>
+                <li>Documentation</li>
+              </ul>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-header">
+                <span class="card-tag">Design</span>
+                <h3>Product &amp; Communication</h3>
+              </div>
+              <p class="card-text">
+                Translating goals into clear specifications, intuitive user
+                flows, and polished deliverables.
+              </p>
+              <ul class="pill-list" aria-label="Product and Communication skills">
+                <li>UI Systems</li>
+                <li>Prototyping</li>
+                <li>Research</li>
+                <li>Collaboration</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container section-grid">
+        <div class="section-heading reveal">
+          <p class="section-index">03</p>
+          <h2 id="projects-title">Projects</h2>
+          <p class="section-note">
+            Example project cards ready to swap with your real repositories and live links.
+          </p>
+        </div>
+        <div class="section-body">
+          <div class="projects-list">
+            <article class="project-card reveal">
+              <div class="project-top">
+                <span class="project-badge">Example Project 01</span>
+                <span class="project-year">Featured</span>
+              </div>
+              <h3>Personal Web Presence</h3>
+              <p>
+                A fast, zero-dependency single-page personal site hosted on
+                GitHub Pages with responsive design, accessible navigation, and
+                an editorial dark aesthetic.
+              </p>
+              <div class="project-footer">
+                <ul class="pill-list" aria-label="Technologies used">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>GitHub Pages</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-top">
+                <span class="project-badge">Example Slot 02</span>
+                <span class="project-year">Customizable</span>
+              </div>
+              <h3>Project Title Two</h3>
+              <p>
+                Replace this example card with a project you want to highlight:
+                what problem it solved, how you approached it, and a link to the
+                repository or live demo.
+              </p>
+              <div class="project-footer">
+                <ul class="pill-list" aria-label="Example tags">
+                  <li>Stack Tag</li>
+                  <li>Architecture</li>
+                  <li>Demo Link</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-top">
+                <span class="project-badge">Example Slot 03</span>
+                <span class="project-year">Customizable</span>
+              </div>
+              <h3>Project Title Three</h3>
+              <p>
+                Add another highlight here — an open-source tool, research piece,
+                case study, or product launch that best represents your work.
+              </p>
+              <div class="project-footer">
+                <ul class="pill-list" aria-label="Example tags">
+                  <li>Open Source</li>
+                  <li>Case Study</li>
+                  <li>Tooling</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container section-grid">
+        <div class="section-heading reveal">
+          <p class="section-index">04</p>
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <div class="section-body reveal">
+          <div class="contact-panel">
+            <div class="contact-copy">
+              <h3>Let's connect</h3>
+              <p>
+                Have an idea, collaboration, or question? Update the links below
+                with your preferred email address and social profiles in
+                <code>index.html</code>.
+              </p>
+            </div>
+            <div class="contact-links">
+              <a
+                class="contact-item"
+                href="mailto:hello@example.com"
+              >
+                <span class="contact-label">Email (example)</span>
+                <span class="contact-value">hello@example.com</span>
+              </a>
+              <a
+                class="contact-item"
+                href="https://github.com/zerodt8-cloud"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/zerodt8-cloud</span>
+              </a>
+              <a
+                class="contact-item"
+                href="https://www.linkedin.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">Add your LinkedIn profile</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Kittiphum Saiphoklang</p>
+      <a href="#top" class="back-to-top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
